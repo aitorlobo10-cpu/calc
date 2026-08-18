@@ -1,0 +1,34 @@
+
+print("=== cAlCuLaDoRa===")
+print("1. sumar")
+print("2. restar")
+print("3. multiplicar")
+print("4. dividir")
+
+opcion = int(input("Elige una opción (1-4): "))
+
+if opcion == 1:
+    NUMERO1 = int(input("Introducir el primer número: "))
+    NUMERO2 = int(input("Introduce el segundo número: "))
+    print("Resultado:", NUMERO1 + NUMERO2)
+
+elif opcion == 2:
+    NUMERO1 = int(input("Introducir el primer número: "))
+    NUMERO2 = int(input("Introducir el segundo número: "))
+    print("Resultado:", NUMERO1 - NUMERO2)
+
+elif opcion == 3:
+    NUMERO1 = int(input("Introducir el primer número: "))
+    NUMERO2 = int(input("Introducir el segundo número: "))
+    print("Resultado:", NUMERO1 * NUMERO2)
+
+elif opcion == 4:
+    NUMERO1 = int(input("Introducir el primer número: "))
+    NUMERO2 = int(input("Introducir el segundo número: "))
+    if NUMERO2 != 0:
+        print("Resultado:", NUMERO1 / NUMERO2)
+    else:
+        print("No se puede dividir entre 0")
+        print("Gracias por confiar en nosotros")
+else:
+    print("Opción no válida")      
